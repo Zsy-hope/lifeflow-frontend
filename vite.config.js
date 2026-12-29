@@ -3,7 +3,7 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  base: './',
+  base: '/lifeflow-frontend/',
 
   server: {
     host: '0.0.0.0',

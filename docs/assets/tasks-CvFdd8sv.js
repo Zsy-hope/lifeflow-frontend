@@ -1,1 +1,0 @@
-import{l as t}from"./index-CJQFaC4J.js";const o=s=>t.get("/tasks",{params:{}}),c=s=>t.post("/tasks",s),k=(s,a)=>t.put(`/tasks/${s}`,a),p=s=>t.patch(`/tasks/${s}/complete`),l=s=>t.delete(`/tasks/${s}`);export{c as a,p as c,l as d,o as g,k as u};
